@@ -1,0 +1,3 @@
+C:\Mingw64\bin\mingw64\bin\cmake.exe -E rm -f CMakeFiles\Cpp_Week1_Tryout.dir/objects.a
+C:\Mingw64\bin\mingw64\bin\ar.exe qc CMakeFiles\Cpp_Week1_Tryout.dir/objects.a @CMakeFiles\Cpp_Week1_Tryout.dir\objects1.rsp
+C:\Mingw64\bin\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\Cpp_Week1_Tryout.dir/objects.a -Wl,--no-whole-archive -o Cpp_Week1_Tryout.exe -Wl,--out-implib,libCpp_Week1_Tryout.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Cpp_Week1_Tryout.dir\linkLibs.rsp
